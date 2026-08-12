@@ -1,0 +1,8 @@
+node_modules/
+frontend/dist/
+data/metro_statistics.db
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.env
+.DS_Store

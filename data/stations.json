@@ -1,0 +1,2224 @@
+{
+  "LN1": [
+    {
+      "id": 64,
+      "name": "SHAHEED STHAL ( NEW BUS ADDA)",
+      "code": "NBAA",
+      "interchange": false,
+      "line_no": 1,
+      "sequence": 0
+    },
+    {
+      "id": 65,
+      "name": "HINDON RIVER",
+      "code": "HDNR",
+      "interchange": false,
+      "line_no": 1,
+      "sequence": 1
+    },
+    {
+      "id": 66,
+      "name": "ARTHALA",
+      "code": "ATHA",
+      "interchange": false,
+      "line_no": 1,
+      "sequence": 2
+    },
+    {
+      "id": 67,
+      "name": "MOHAN NAGAR",
+      "code": "MNGM",
+      "interchange": false,
+      "line_no": 1,
+      "sequence": 3
+    },
+    {
+      "id": 68,
+      "name": "SHYAM PARK",
+      "code": "SMPK",
+      "interchange": false,
+      "line_no": 1,
+      "sequence": 4
+    },
+    {
+      "id": 69,
+      "name": "MAJOR MOHIT SHARMA RAJENDRA NAGAR",
+      "code": "RJNM",
+      "interchange": false,
+      "line_no": 1,
+      "sequence": 5
+    },
+    {
+      "id": 70,
+      "name": "RAJ BAGH",
+      "code": "RJBH",
+      "interchange": false,
+      "line_no": 1,
+      "sequence": 6
+    },
+    {
+      "id": 71,
+      "name": "SHAHEED NAGAR",
+      "code": "SHDN",
+      "interchange": false,
+      "line_no": 1,
+      "sequence": 7
+    },
+    {
+      "id": 72,
+      "name": "DILSHAD GARDEN",
+      "code": "DSG",
+      "interchange": false,
+      "line_no": 1,
+      "sequence": 8
+    },
+    {
+      "id": 73,
+      "name": "JHILMIL",
+      "code": "JLML",
+      "interchange": false,
+      "line_no": 1,
+      "sequence": 9
+    },
+    {
+      "id": 74,
+      "name": "MANSAROVAR PARK",
+      "code": "MPK",
+      "interchange": false,
+      "line_no": 1,
+      "sequence": 10
+    },
+    {
+      "id": 75,
+      "name": "SHAHDARA",
+      "code": "SHD",
+      "interchange": false,
+      "line_no": 1,
+      "sequence": 11
+    },
+    {
+      "id": 76,
+      "name": "WELCOME",
+      "code": "WC",
+      "interchange": true,
+      "line_no": 1,
+      "sequence": 12
+    },
+    {
+      "id": 77,
+      "name": "SEELAMPUR",
+      "code": "SLAP",
+      "interchange": false,
+      "line_no": 1,
+      "sequence": 13
+    },
+    {
+      "id": 78,
+      "name": "SHASTRI PARK",
+      "code": "SHPK",
+      "interchange": false,
+      "line_no": 1,
+      "sequence": 14
+    },
+    {
+      "id": 21,
+      "name": "KASHMERE GATE",
+      "code": "KG",
+      "interchange": true,
+      "line_no": 1,
+      "sequence": 15
+    },
+    {
+      "id": 79,
+      "name": "TIS HAZARI",
+      "code": "TZI",
+      "interchange": false,
+      "line_no": 1,
+      "sequence": 16
+    },
+    {
+      "id": 80,
+      "name": "PULBANGASH",
+      "code": "PBGH",
+      "interchange": false,
+      "line_no": 1,
+      "sequence": 17
+    },
+    {
+      "id": 81,
+      "name": "PRATAP NAGAR",
+      "code": "PRA",
+      "interchange": false,
+      "line_no": 1,
+      "sequence": 18
+    },
+    {
+      "id": 82,
+      "name": "SHASTRI NAGAR",
+      "code": "SHT",
+      "interchange": false,
+      "line_no": 1,
+      "sequence": 19
+    },
+    {
+      "id": 92,
+      "name": "INDERLOK",
+      "code": "ILOK",
+      "interchange": true,
+      "line_no": 1,
+      "sequence": 20
+    },
+    {
+      "id": 83,
+      "name": "KANHAIYA NAGAR ",
+      "code": "KN",
+      "interchange": false,
+      "line_no": 1,
+      "sequence": 21
+    },
+    {
+      "id": 84,
+      "name": "KESHAV PURAM",
+      "code": "KP",
+      "interchange": false,
+      "line_no": 1,
+      "sequence": 22
+    },
+    {
+      "id": 85,
+      "name": "NETAJI SUBHASH PLACE",
+      "code": "NSHP",
+      "interchange": true,
+      "line_no": 1,
+      "sequence": 23
+    },
+    {
+      "id": 86,
+      "name": "KOHAT ENCLAVE",
+      "code": "KE",
+      "interchange": false,
+      "line_no": 1,
+      "sequence": 24
+    },
+    {
+      "id": 87,
+      "name": "PITAMPURA",
+      "code": "PTP",
+      "interchange": false,
+      "line_no": 1,
+      "sequence": 25
+    },
+    {
+      "id": 88,
+      "name": "ROHINI EAST",
+      "code": "RHE",
+      "interchange": false,
+      "line_no": 1,
+      "sequence": 26
+    },
+    {
+      "id": 89,
+      "name": "ROHINI WEST",
+      "code": "RHW",
+      "interchange": false,
+      "line_no": 1,
+      "sequence": 27
+    },
+    {
+      "id": 90,
+      "name": "RITHALA",
+      "code": "RI",
+      "interchange": false,
+      "line_no": 1,
+      "sequence": 28
+    }
+  ],
+  "LN2": [
+    {
+      "id": 48,
+      "name": "SAMAYPUR BADLI",
+      "code": "SPBI",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 0
+    },
+    {
+      "id": 49,
+      "name": "ROHINI SECTOR - 18, 19",
+      "code": "RISE",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 1
+    },
+    {
+      "id": 50,
+      "name": "HAIDERPUR BADLI MOR",
+      "code": "BIMR",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 2
+    },
+    {
+      "id": 51,
+      "name": "JAHANGIRPURI",
+      "code": "JGPI",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 3
+    },
+    {
+      "id": 52,
+      "name": "ADARSH NAGAR",
+      "code": "AHNR",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 4
+    },
+    {
+      "id": 53,
+      "name": "AZADPUR",
+      "code": "AZU",
+      "interchange": true,
+      "line_no": 2,
+      "sequence": 5
+    },
+    {
+      "id": 54,
+      "name": "MODEL TOWN",
+      "code": "MDTW",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 6
+    },
+    {
+      "id": 55,
+      "name": "GURU TEG BAHADUR NAGAR",
+      "code": "GTBR",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 7
+    },
+    {
+      "id": 56,
+      "name": "VISHWAVIDYALAYA",
+      "code": "VW",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 8
+    },
+    {
+      "id": 57,
+      "name": "VIDHAN SABHA",
+      "code": "VS",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 9
+    },
+    {
+      "id": 58,
+      "name": "CIVIL LINES",
+      "code": "CL",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 10
+    },
+    {
+      "id": 21,
+      "name": "KASHMERE GATE",
+      "code": "KG",
+      "interchange": true,
+      "line_no": 2,
+      "sequence": 11
+    },
+    {
+      "id": 22,
+      "name": "CHANDNI CHOWK",
+      "code": "CHK",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 12
+    },
+    {
+      "id": 23,
+      "name": "CHAWRI BAZAR",
+      "code": "CWBR",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 13
+    },
+    {
+      "id": 26,
+      "name": "NEW DELHI (Yellow & Airport Line)",
+      "code": "NDI",
+      "interchange": true,
+      "line_no": 2,
+      "sequence": 14
+    },
+    {
+      "id": 20,
+      "name": "RAJIV CHOWK",
+      "code": "RCK",
+      "interchange": true,
+      "line_no": 2,
+      "sequence": 15
+    },
+    {
+      "id": 59,
+      "name": "PATEL CHOWK",
+      "code": "PTCK",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 16
+    },
+    {
+      "id": 60,
+      "name": "CENTRAL SECRETARIAT",
+      "code": "CTST",
+      "interchange": true,
+      "line_no": 2,
+      "sequence": 17
+    },
+    {
+      "id": 30,
+      "name": "UDYOG BHAWAN",
+      "code": "UDB",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 18
+    },
+    {
+      "id": 31,
+      "name": "LOK KALYAN MARG",
+      "code": "LKM",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 19
+    },
+    {
+      "id": 32,
+      "name": "JOR BAGH",
+      "code": "JB",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 20
+    },
+    {
+      "id": 33,
+      "name": "DILLI HAAT - INA",
+      "code": "INA",
+      "interchange": true,
+      "line_no": 2,
+      "sequence": 21
+    },
+    {
+      "id": 34,
+      "name": "AIIMS",
+      "code": "AIIMS",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 22
+    },
+    {
+      "id": 35,
+      "name": "GREEN PARK",
+      "code": "GNPK",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 23
+    },
+    {
+      "id": 61,
+      "name": "HAUZ KHAS",
+      "code": "HKS",
+      "interchange": true,
+      "line_no": 2,
+      "sequence": 24
+    },
+    {
+      "id": 36,
+      "name": "MALVIYA NAGAR",
+      "code": "MVNR",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 25
+    },
+    {
+      "id": 37,
+      "name": "SAKET",
+      "code": "SAKT",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 26
+    },
+    {
+      "id": 38,
+      "name": "QUTAB MINAR",
+      "code": "QM",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 27
+    },
+    {
+      "id": 40,
+      "name": "CHHATARPUR",
+      "code": "CHTP",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 28
+    },
+    {
+      "id": 39,
+      "name": "SULTANPUR",
+      "code": "SLTP",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 29
+    },
+    {
+      "id": 41,
+      "name": "GHITORNI",
+      "code": "GTNI",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 30
+    },
+    {
+      "id": 42,
+      "name": "ARJAN GARH",
+      "code": "AJG",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 31
+    },
+    {
+      "id": 43,
+      "name": "GURU DRONACHARYA",
+      "code": "GE",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 32
+    },
+    {
+      "id": 44,
+      "name": "SIKANDERPUR",
+      "code": "SKRP",
+      "interchange": true,
+      "line_no": 2,
+      "sequence": 33
+    },
+    {
+      "id": 45,
+      "name": "M.G. ROAD",
+      "code": "MGRO",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 34
+    },
+    {
+      "id": 46,
+      "name": "IFFCO CHOWK",
+      "code": "IFOC",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 35
+    },
+    {
+      "id": 47,
+      "name": "MILLENNIUM CITY CENTRE GURUGRAM",
+      "code": "HCC",
+      "interchange": false,
+      "line_no": 2,
+      "sequence": 36
+    }
+  ],
+  "LN3": [
+    {
+      "id": 243,
+      "name": "DWARKA SECTOR - 21",
+      "code": "DSTO",
+      "interchange": true,
+      "line_no": 3,
+      "sequence": 0
+    },
+    {
+      "id": 240,
+      "name": "DWARKA SECTOR - 8",
+      "code": "DSET",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 1
+    },
+    {
+      "id": 239,
+      "name": "DWARKA SECTOR - 9",
+      "code": "DSN",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 2
+    },
+    {
+      "id": 238,
+      "name": "DWARKA SECTOR - 10",
+      "code": "DST",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 3
+    },
+    {
+      "id": 248,
+      "name": "DWARKA SECTOR - 11",
+      "code": "DSE",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 4
+    },
+    {
+      "id": 236,
+      "name": "DWARKA SECTOR - 12",
+      "code": "DSW",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 5
+    },
+    {
+      "id": 235,
+      "name": "DWARKA SECTOR - 13",
+      "code": "DSTN",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 6
+    },
+    {
+      "id": 234,
+      "name": "DWARKA SECTOR - 14",
+      "code": "DSFN",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 7
+    },
+    {
+      "id": 233,
+      "name": "DWARKA",
+      "code": "DW",
+      "interchange": true,
+      "line_no": 3,
+      "sequence": 8
+    },
+    {
+      "id": 232,
+      "name": "DWARKA MOR",
+      "code": "DM",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 9
+    },
+    {
+      "id": 231,
+      "name": "NAWADA",
+      "code": "NWD",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 10
+    },
+    {
+      "id": 230,
+      "name": "UTTAM NAGAR WEST",
+      "code": "UNW",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 11
+    },
+    {
+      "id": 229,
+      "name": "UTTAM NAGAR EAST",
+      "code": "UNE",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 12
+    },
+    {
+      "id": 228,
+      "name": "JANAKPURI WEST",
+      "code": "JPW",
+      "interchange": true,
+      "line_no": 3,
+      "sequence": 13
+    },
+    {
+      "id": 227,
+      "name": "JANAKPURI EAST",
+      "code": "JPE",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 14
+    },
+    {
+      "id": 226,
+      "name": "TILAK NAGAR",
+      "code": "TN",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 15
+    },
+    {
+      "id": 225,
+      "name": "SUBHASH NAGAR",
+      "code": "SN",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 16
+    },
+    {
+      "id": 223,
+      "name": "TAGORE GARDEN",
+      "code": "TG",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 17
+    },
+    {
+      "id": 224,
+      "name": "RAJOURI GARDEN",
+      "code": "RG",
+      "interchange": true,
+      "line_no": 3,
+      "sequence": 18
+    },
+    {
+      "id": 222,
+      "name": "RAMESH NAGAR",
+      "code": "RN",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 19
+    },
+    {
+      "id": 221,
+      "name": "MOTI NAGAR",
+      "code": "MN",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 20
+    },
+    {
+      "id": 91,
+      "name": "KIRTI NAGAR",
+      "code": "KNR",
+      "interchange": true,
+      "line_no": 3,
+      "sequence": 21
+    },
+    {
+      "id": 220,
+      "name": "SHADIPUR",
+      "code": "SP",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 22
+    },
+    {
+      "id": 219,
+      "name": "PATEL NAGAR",
+      "code": "PN",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 23
+    },
+    {
+      "id": 218,
+      "name": "RAJENDRA PLACE",
+      "code": "RP",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 24
+    },
+    {
+      "id": 217,
+      "name": "KAROL BAGH",
+      "code": "KB",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 25
+    },
+    {
+      "id": 216,
+      "name": "JHANDEWALAN",
+      "code": "JW",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 26
+    },
+    {
+      "id": 215,
+      "name": "RAMAKRISHNA ASHRAM MARG",
+      "code": "RKAM",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 27
+    },
+    {
+      "id": 20,
+      "name": "RAJIV CHOWK",
+      "code": "RCK",
+      "interchange": true,
+      "line_no": 3,
+      "sequence": 28
+    },
+    {
+      "id": 25,
+      "name": "BARAKHAMBA ROAD",
+      "code": "BRKR",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 29
+    },
+    {
+      "id": 24,
+      "name": "MANDI HOUSE",
+      "code": "MDHS",
+      "interchange": true,
+      "line_no": 3,
+      "sequence": 30
+    },
+    {
+      "id": 214,
+      "name": "SUPREME COURT",
+      "code": "PTMD",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 31
+    },
+    {
+      "id": 213,
+      "name": "INDRAPRASTHA",
+      "code": "IDPT",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 32
+    },
+    {
+      "id": 212,
+      "name": "YAMUNA BANK",
+      "code": "YB",
+      "interchange": true,
+      "line_no": 3,
+      "sequence": 33
+    },
+    {
+      "id": 211,
+      "name": "AKSHARDHAM",
+      "code": "ASDM",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 34
+    },
+    {
+      "id": 210,
+      "name": "MAYUR VIHAR -I",
+      "code": "MVP1",
+      "interchange": true,
+      "line_no": 3,
+      "sequence": 35
+    },
+    {
+      "id": 209,
+      "name": "MAYUR VIHAR EXTENSION",
+      "code": "MVE",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 36
+    },
+    {
+      "id": 208,
+      "name": "NEW ASHOK NAGAR",
+      "code": "NAGR",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 37
+    },
+    {
+      "id": 207,
+      "name": "NOIDA SECTOR-15",
+      "code": "NSFT",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 38
+    },
+    {
+      "id": 206,
+      "name": "NOIDA SECTOR-16",
+      "code": "NSST",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 39
+    },
+    {
+      "id": 205,
+      "name": "NOIDA SECTOR-18",
+      "code": "NSET",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 40
+    },
+    {
+      "id": 140,
+      "name": "BOTANICAL GARDEN",
+      "code": "BCGN",
+      "interchange": true,
+      "line_no": 3,
+      "sequence": 41
+    },
+    {
+      "id": 204,
+      "name": "GOLF COURSE",
+      "code": "GEC",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 42
+    },
+    {
+      "id": 27,
+      "name": "NOIDA CITY CENTRE",
+      "code": "NCC",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 43
+    },
+    {
+      "id": 203,
+      "name": "SECTOR - 34 NOIDA",
+      "code": "STFN",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 44
+    },
+    {
+      "id": 202,
+      "name": "SECTOR - 52 NOIDA",
+      "code": "SFTN",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 45
+    },
+    {
+      "id": 201,
+      "name": "SECTOR - 61 NOIDA",
+      "code": "SSON",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 46
+    },
+    {
+      "id": 200,
+      "name": "SECTOR - 59 NOIDA",
+      "code": "SFNN",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 47
+    },
+    {
+      "id": 199,
+      "name": "SECTOR - 62 NOIDA",
+      "code": "SSTN",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 48
+    },
+    {
+      "id": 198,
+      "name": "NOIDA ELECTRONIC CITY",
+      "code": "NECC",
+      "interchange": false,
+      "line_no": 3,
+      "sequence": 49
+    }
+  ],
+  "LN4": [
+    {
+      "id": 212,
+      "name": "YAMUNA BANK",
+      "code": "YB",
+      "interchange": true,
+      "line_no": 4,
+      "sequence": 0
+    },
+    {
+      "id": 197,
+      "name": "LAXMI NAGAR",
+      "code": "LN",
+      "interchange": false,
+      "line_no": 4,
+      "sequence": 1
+    },
+    {
+      "id": 196,
+      "name": "NIRMAN VIHAR",
+      "code": "NV",
+      "interchange": false,
+      "line_no": 4,
+      "sequence": 2
+    },
+    {
+      "id": 195,
+      "name": "PREET VIHAR",
+      "code": "PTVR",
+      "interchange": false,
+      "line_no": 4,
+      "sequence": 3
+    },
+    {
+      "id": 194,
+      "name": "KARKARDUMA",
+      "code": "KKDA",
+      "interchange": true,
+      "line_no": 4,
+      "sequence": 4
+    },
+    {
+      "id": 193,
+      "name": "ANAND VIHAR ISBT",
+      "code": "AVIT",
+      "interchange": true,
+      "line_no": 4,
+      "sequence": 5
+    },
+    {
+      "id": 192,
+      "name": "KAUSHAMBI",
+      "code": "KSHI",
+      "interchange": false,
+      "line_no": 4,
+      "sequence": 6
+    },
+    {
+      "id": 28,
+      "name": "VAISHALI",
+      "code": "VASI",
+      "interchange": false,
+      "line_no": 4,
+      "sequence": 7
+    }
+  ],
+  "LN5": [
+    {
+      "id": 91,
+      "name": "KIRTI NAGAR",
+      "code": "KNR",
+      "interchange": true,
+      "line_no": 5,
+      "sequence": 0
+    },
+    {
+      "id": 93,
+      "name": "SATGURU RAM SINGH MARG",
+      "code": "SRSM",
+      "interchange": false,
+      "line_no": 5,
+      "sequence": 1
+    },
+    {
+      "id": 92,
+      "name": "INDERLOK",
+      "code": "ILOK",
+      "interchange": true,
+      "line_no": 5,
+      "sequence": 2
+    },
+    {
+      "id": 94,
+      "name": "ASHOK PARK MAIN",
+      "code": "APMN",
+      "interchange": true,
+      "line_no": 5,
+      "sequence": 3
+    },
+    {
+      "id": 95,
+      "name": "PUNJABI BAGH",
+      "code": "PBGA",
+      "interchange": false,
+      "line_no": 5,
+      "sequence": 4
+    },
+    {
+      "id": 166,
+      "name": "PUNJABI BAGH WEST",
+      "code": "PBGW",
+      "interchange": true,
+      "line_no": 5,
+      "sequence": 5
+    },
+    {
+      "id": 96,
+      "name": "SHIVAJI PARK",
+      "code": "SHVP",
+      "interchange": false,
+      "line_no": 5,
+      "sequence": 6
+    },
+    {
+      "id": 97,
+      "name": "MADIPUR",
+      "code": "MAPR",
+      "interchange": false,
+      "line_no": 5,
+      "sequence": 7
+    },
+    {
+      "id": 98,
+      "name": "PASCHIM VIHAR EAST",
+      "code": "PVE",
+      "interchange": false,
+      "line_no": 5,
+      "sequence": 8
+    },
+    {
+      "id": 99,
+      "name": "PASCHIM VIHAR WEST",
+      "code": "PVW",
+      "interchange": false,
+      "line_no": 5,
+      "sequence": 9
+    },
+    {
+      "id": 100,
+      "name": "PEERAGARHI",
+      "code": "PAGI",
+      "interchange": false,
+      "line_no": 5,
+      "sequence": 10
+    },
+    {
+      "id": 101,
+      "name": "UDYOG NAGAR",
+      "code": "UNRG",
+      "interchange": false,
+      "line_no": 5,
+      "sequence": 11
+    },
+    {
+      "id": 102,
+      "name": "MAHARAJA SURAJMAL STADIUM",
+      "code": "SMSM",
+      "interchange": false,
+      "line_no": 5,
+      "sequence": 12
+    },
+    {
+      "id": 103,
+      "name": "NANGLOI",
+      "code": "NNOI",
+      "interchange": false,
+      "line_no": 5,
+      "sequence": 13
+    },
+    {
+      "id": 104,
+      "name": "NANGLOI RAILWAY STATION",
+      "code": "NRSN",
+      "interchange": false,
+      "line_no": 5,
+      "sequence": 14
+    },
+    {
+      "id": 105,
+      "name": "RAJDHANI PARK",
+      "code": "RDPK",
+      "interchange": false,
+      "line_no": 5,
+      "sequence": 15
+    },
+    {
+      "id": 106,
+      "name": "MUNDKA",
+      "code": "MUDK",
+      "interchange": false,
+      "line_no": 5,
+      "sequence": 16
+    },
+    {
+      "id": 107,
+      "name": "MUNDKA INDUSTRIAL AREA (MIA)",
+      "code": "MIAA",
+      "interchange": false,
+      "line_no": 5,
+      "sequence": 17
+    },
+    {
+      "id": 108,
+      "name": "GHEVRA METRO STATION",
+      "code": "GHEM",
+      "interchange": false,
+      "line_no": 5,
+      "sequence": 18
+    },
+    {
+      "id": 109,
+      "name": "TIKRI KALAN",
+      "code": "TKLM",
+      "interchange": false,
+      "line_no": 5,
+      "sequence": 19
+    },
+    {
+      "id": 110,
+      "name": "TIKRI BORDER",
+      "code": "TKBR",
+      "interchange": false,
+      "line_no": 5,
+      "sequence": 20
+    },
+    {
+      "id": 111,
+      "name": "PANDIT SHREE RAM SHARMA",
+      "code": "MIEE",
+      "interchange": false,
+      "line_no": 5,
+      "sequence": 21
+    },
+    {
+      "id": 112,
+      "name": "BAHADURGARH CITY",
+      "code": "BUSS",
+      "interchange": false,
+      "line_no": 5,
+      "sequence": 22
+    },
+    {
+      "id": 113,
+      "name": "BRIG. HOSHIAR SINGH",
+      "code": "CIPK",
+      "interchange": false,
+      "line_no": 5,
+      "sequence": 23
+    }
+  ],
+  "LN6": [
+    {
+      "id": 21,
+      "name": "KASHMERE GATE",
+      "code": "KG",
+      "interchange": true,
+      "line_no": 6,
+      "sequence": 0
+    },
+    {
+      "id": 16,
+      "name": "LAL QUILA",
+      "code": "LLQA",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 1
+    },
+    {
+      "id": 17,
+      "name": "JAMA MASJID",
+      "code": "JAMD",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 2
+    },
+    {
+      "id": 18,
+      "name": "DELHI GATE",
+      "code": "DLIG",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 3
+    },
+    {
+      "id": 19,
+      "name": "ITO",
+      "code": "ITO",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 4
+    },
+    {
+      "id": 24,
+      "name": "MANDI HOUSE",
+      "code": "MDHS",
+      "interchange": true,
+      "line_no": 6,
+      "sequence": 5
+    },
+    {
+      "id": 114,
+      "name": "JANPATH",
+      "code": "JNPH",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 6
+    },
+    {
+      "id": 60,
+      "name": "CENTRAL SECRETARIAT",
+      "code": "CTST",
+      "interchange": true,
+      "line_no": 6,
+      "sequence": 7
+    },
+    {
+      "id": 115,
+      "name": "KHAN MARKET",
+      "code": "KM",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 8
+    },
+    {
+      "id": 116,
+      "name": "JLN STADIUM",
+      "code": "JLNS",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 9
+    },
+    {
+      "id": 117,
+      "name": "JANGPURA",
+      "code": "JGPA",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 10
+    },
+    {
+      "id": 118,
+      "name": "LAJPAT NAGAR",
+      "code": "LJPN",
+      "interchange": true,
+      "line_no": 6,
+      "sequence": 11
+    },
+    {
+      "id": 119,
+      "name": "MOOLCHAND",
+      "code": "MLCD",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 12
+    },
+    {
+      "id": 120,
+      "name": "KAILASH COLONY",
+      "code": "KHCY",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 13
+    },
+    {
+      "id": 121,
+      "name": "NEHRU PLACE",
+      "code": "NP",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 14
+    },
+    {
+      "id": 148,
+      "name": "KALKAJI MANDIR",
+      "code": "KJMD",
+      "interchange": true,
+      "line_no": 6,
+      "sequence": 15
+    },
+    {
+      "id": 122,
+      "name": "GOVIND PURI",
+      "code": "GDPI",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 16
+    },
+    {
+      "id": 123,
+      "name": "HARKESH NAGAR OKHLA",
+      "code": "HNOK",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 17
+    },
+    {
+      "id": 124,
+      "name": "JASOLA-APOLLO",
+      "code": "JLA",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 18
+    },
+    {
+      "id": 125,
+      "name": "SARITA VIHAR",
+      "code": "STVR",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 19
+    },
+    {
+      "id": 126,
+      "name": "MOHAN ESTATE",
+      "code": "METE",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 20
+    },
+    {
+      "id": 127,
+      "name": "TUGHLAKABAD STATION",
+      "code": "TKDS",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 21
+    },
+    {
+      "id": 128,
+      "name": "BADARPUR BORDER",
+      "code": "BAPB",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 22
+    },
+    {
+      "id": 129,
+      "name": "SARAI",
+      "code": "SRAI",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 23
+    },
+    {
+      "id": 130,
+      "name": "NHPC CHOWK",
+      "code": "NHPC",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 24
+    },
+    {
+      "id": 131,
+      "name": "MEWALA MAHARAJPUR",
+      "code": "MMJR",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 25
+    },
+    {
+      "id": 132,
+      "name": "SECTOR-28",
+      "code": "STTA",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 26
+    },
+    {
+      "id": 133,
+      "name": "BADKAL MOR",
+      "code": "BKMR",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 27
+    },
+    {
+      "id": 134,
+      "name": "OLD FARIDABAD",
+      "code": "OFDB",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 28
+    },
+    {
+      "id": 136,
+      "name": "NEELAM CHOWK AJRONDA",
+      "code": "NCAJ",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 29
+    },
+    {
+      "id": 135,
+      "name": "BATA CHOWK",
+      "code": "BACH",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 30
+    },
+    {
+      "id": 137,
+      "name": "ESCORTS MUJESAR",
+      "code": "ECMJ",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 31
+    },
+    {
+      "id": 138,
+      "name": "SANT SURDAS (SIHI)",
+      "code": "NCBC",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 32
+    },
+    {
+      "id": 139,
+      "name": "RAJA NAHAR SINGH (BALLABHGARH)",
+      "code": "BVHM",
+      "interchange": false,
+      "line_no": 6,
+      "sequence": 33
+    }
+  ],
+  "LN7": [
+    {
+      "id": 163,
+      "name": "MAJLIS PARK",
+      "code": "MKPR",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 0
+    },
+    {
+      "id": 53,
+      "name": "AZADPUR",
+      "code": "AZU",
+      "interchange": true,
+      "line_no": 7,
+      "sequence": 1
+    },
+    {
+      "id": 164,
+      "name": "SHALIMAR BAGH",
+      "code": "SMBG",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 2
+    },
+    {
+      "id": 85,
+      "name": "NETAJI SUBHASH PLACE",
+      "code": "NSHP",
+      "interchange": true,
+      "line_no": 7,
+      "sequence": 3
+    },
+    {
+      "id": 165,
+      "name": "SHAKURPUR",
+      "code": "SAKP",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 4
+    },
+    {
+      "id": 166,
+      "name": "PUNJABI BAGH WEST",
+      "code": "PBGW",
+      "interchange": true,
+      "line_no": 7,
+      "sequence": 5
+    },
+    {
+      "id": 167,
+      "name": "ESI-BASAIDARAPUR",
+      "code": "ESIH",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 6
+    },
+    {
+      "id": 224,
+      "name": "RAJOURI GARDEN",
+      "code": "RG",
+      "interchange": true,
+      "line_no": 7,
+      "sequence": 7
+    },
+    {
+      "id": 168,
+      "name": "MAYAPURI",
+      "code": "MYPI",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 8
+    },
+    {
+      "id": 169,
+      "name": "NARAINA VIHAR",
+      "code": "NAVR",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 9
+    },
+    {
+      "id": 170,
+      "name": "DELHI CANTT.",
+      "code": "DLIC",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 10
+    },
+    {
+      "id": 171,
+      "name": "DURGABAI DESHMUKH SOUTH CAMPUS",
+      "code": "DDSC",
+      "interchange": true,
+      "line_no": 7,
+      "sequence": 11
+    },
+    {
+      "id": 172,
+      "name": "SIR M. VISHWESHWARAIAH MOTI BAGH",
+      "code": "SVMB",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 12
+    },
+    {
+      "id": 173,
+      "name": "BHIKAJI CAMA PLACE",
+      "code": "BKCP",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 13
+    },
+    {
+      "id": 174,
+      "name": "SAROJINI NAGAR",
+      "code": "SOJI",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 14
+    },
+    {
+      "id": 33,
+      "name": "DILLI HAAT - INA",
+      "code": "INA",
+      "interchange": true,
+      "line_no": 7,
+      "sequence": 15
+    },
+    {
+      "id": 175,
+      "name": "SOUTH EXTENSION",
+      "code": "SOEN",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 16
+    },
+    {
+      "id": 118,
+      "name": "LAJPAT NAGAR",
+      "code": "LJPN",
+      "interchange": true,
+      "line_no": 7,
+      "sequence": 17
+    },
+    {
+      "id": 176,
+      "name": "VINOBAPURI",
+      "code": "VNPR",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 18
+    },
+    {
+      "id": 177,
+      "name": "ASHRAM",
+      "code": "AHRM",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 19
+    },
+    {
+      "id": 178,
+      "name": "SARAI KALE KHAN - NIZAMUDDIN",
+      "code": "NIZM",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 20
+    },
+    {
+      "id": 210,
+      "name": "MAYUR VIHAR -I",
+      "code": "MVP1",
+      "interchange": true,
+      "line_no": 7,
+      "sequence": 21
+    },
+    {
+      "id": 179,
+      "name": "MAYUR VIHAR POCKET-1",
+      "code": "MVPO",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 22
+    },
+    {
+      "id": 180,
+      "name": "TRILOKPURI-SANJAY LAKE",
+      "code": "TKPR",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 23
+    },
+    {
+      "id": 181,
+      "name": "EAST VINOD NAGAR-MAYUR VIHAR -II",
+      "code": "VENT",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 24
+    },
+    {
+      "id": 182,
+      "name": "MANDAWALI - WEST VINOD NAGAR",
+      "code": "VNNR",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 25
+    },
+    {
+      "id": 183,
+      "name": "I.P. EXTENSION",
+      "code": "IPE",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 26
+    },
+    {
+      "id": 193,
+      "name": "ANAND VIHAR ISBT",
+      "code": "AVIT",
+      "interchange": true,
+      "line_no": 7,
+      "sequence": 27
+    },
+    {
+      "id": 194,
+      "name": "KARKARDUMA",
+      "code": "KKDA",
+      "interchange": true,
+      "line_no": 7,
+      "sequence": 28
+    },
+    {
+      "id": 184,
+      "name": "KARKARDUMA COURT",
+      "code": "KKDC",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 29
+    },
+    {
+      "id": 185,
+      "name": "KRISHNA NAGAR",
+      "code": "KHNA",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 30
+    },
+    {
+      "id": 186,
+      "name": "EAST AZAD NAGAR",
+      "code": "EANR",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 31
+    },
+    {
+      "id": 76,
+      "name": "WELCOME",
+      "code": "WC",
+      "interchange": true,
+      "line_no": 7,
+      "sequence": 32
+    },
+    {
+      "id": 187,
+      "name": "JAFRABAD",
+      "code": "JFRB",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 33
+    },
+    {
+      "id": 188,
+      "name": "MAUJPUR-BABARPUR",
+      "code": "MUPR",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 34
+    },
+    {
+      "id": 189,
+      "name": "GOKULPURI",
+      "code": "GKPR",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 35
+    },
+    {
+      "id": 190,
+      "name": "JOHRI ENCLAVE",
+      "code": "JIEE",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 36
+    },
+    {
+      "id": 191,
+      "name": "SHIV VIHAR",
+      "code": "SVVR",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 37
+    },
+    {
+      "id": 265,
+      "name": "YAMUNA VIHAR",
+      "code": "YMVR",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 38
+    },
+    {
+      "id": 266,
+      "name": "BHAJANPURA",
+      "code": "BJPU",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 39
+    },
+    {
+      "id": 267,
+      "name": "KHAJURI KHAS",
+      "code": "KJKS",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 40
+    },
+    {
+      "id": 268,
+      "name": "SONIA VIHAR",
+      "code": "SNVH",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 41
+    },
+    {
+      "id": 269,
+      "name": "JAGATPUR VILLAGE",
+      "code": "JPVE",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 42
+    },
+    {
+      "id": 270,
+      "name": "JHARODA MAJRA",
+      "code": "JRMJ",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 43
+    },
+    {
+      "id": 271,
+      "name": "BURARI",
+      "code": "BURI",
+      "interchange": false,
+      "line_no": 7,
+      "sequence": 44
+    }
+  ],
+  "LN8": [
+    {
+      "id": 263,
+      "name": "KRISHNA PARK EXTENSION",
+      "code": "KPEN",
+      "interchange": false,
+      "line_no": 8,
+      "sequence": 0
+    },
+    {
+      "id": 228,
+      "name": "JANAKPURI WEST",
+      "code": "JPW",
+      "interchange": true,
+      "line_no": 8,
+      "sequence": 1
+    },
+    {
+      "id": 162,
+      "name": "DABRI MOR - JANAKPURI SOUTH",
+      "code": "DBMR",
+      "interchange": false,
+      "line_no": 8,
+      "sequence": 2
+    },
+    {
+      "id": 161,
+      "name": "DASHRATHPURI",
+      "code": "DSHP",
+      "interchange": false,
+      "line_no": 8,
+      "sequence": 3
+    },
+    {
+      "id": 160,
+      "name": "PALAM",
+      "code": "PALM",
+      "interchange": false,
+      "line_no": 8,
+      "sequence": 4
+    },
+    {
+      "id": 159,
+      "name": "SADAR BAZAR CANTONMENT",
+      "code": "SABR",
+      "interchange": false,
+      "line_no": 8,
+      "sequence": 5
+    },
+    {
+      "id": 158,
+      "name": "TERMINAL 1-IGI AIRPORT",
+      "code": "IGDA",
+      "interchange": false,
+      "line_no": 8,
+      "sequence": 6
+    },
+    {
+      "id": 157,
+      "name": "SHANKAR VIHAR",
+      "code": "SKVR",
+      "interchange": false,
+      "line_no": 8,
+      "sequence": 7
+    },
+    {
+      "id": 156,
+      "name": "VASANT VIHAR",
+      "code": "VTVR",
+      "interchange": false,
+      "line_no": 8,
+      "sequence": 8
+    },
+    {
+      "id": 155,
+      "name": "MUNIRKA",
+      "code": "MIRK",
+      "interchange": false,
+      "line_no": 8,
+      "sequence": 9
+    },
+    {
+      "id": 154,
+      "name": "R.K.PURAM",
+      "code": "RKPM",
+      "interchange": false,
+      "line_no": 8,
+      "sequence": 10
+    },
+    {
+      "id": 153,
+      "name": "IIT",
+      "code": "IIT",
+      "interchange": false,
+      "line_no": 8,
+      "sequence": 11
+    },
+    {
+      "id": 61,
+      "name": "HAUZ KHAS",
+      "code": "HKS",
+      "interchange": true,
+      "line_no": 8,
+      "sequence": 12
+    },
+    {
+      "id": 152,
+      "name": "PANCHSHEEL PARK",
+      "code": "PSPK",
+      "interchange": false,
+      "line_no": 8,
+      "sequence": 13
+    },
+    {
+      "id": 151,
+      "name": "CHIRAG DELHI",
+      "code": "CDLI",
+      "interchange": false,
+      "line_no": 8,
+      "sequence": 14
+    },
+    {
+      "id": 150,
+      "name": "GREATER KAILASH",
+      "code": "GKEI",
+      "interchange": false,
+      "line_no": 8,
+      "sequence": 15
+    },
+    {
+      "id": 149,
+      "name": "NEHRU ENCLAVE",
+      "code": "NUEE",
+      "interchange": false,
+      "line_no": 8,
+      "sequence": 16
+    },
+    {
+      "id": 148,
+      "name": "KALKAJI MANDIR",
+      "code": "KJMD",
+      "interchange": true,
+      "line_no": 8,
+      "sequence": 17
+    },
+    {
+      "id": 147,
+      "name": "OKHLA NSIC",
+      "code": "OKNS",
+      "interchange": false,
+      "line_no": 8,
+      "sequence": 18
+    },
+    {
+      "id": 146,
+      "name": "SUKHDEV VIHAR",
+      "code": "IWNR",
+      "interchange": false,
+      "line_no": 8,
+      "sequence": 19
+    },
+    {
+      "id": 145,
+      "name": "JAMIA MILLIA ISLAMIA",
+      "code": "JANR",
+      "interchange": false,
+      "line_no": 8,
+      "sequence": 20
+    },
+    {
+      "id": 144,
+      "name": "OKHLA VIHAR",
+      "code": "OVA",
+      "interchange": false,
+      "line_no": 8,
+      "sequence": 21
+    },
+    {
+      "id": 143,
+      "name": "JASOLA VIHAR SHAHEEN BAGH",
+      "code": "JLA8",
+      "interchange": false,
+      "line_no": 8,
+      "sequence": 22
+    },
+    {
+      "id": 142,
+      "name": "KALINDI KUNJ",
+      "code": "KIKJ",
+      "interchange": false,
+      "line_no": 8,
+      "sequence": 23
+    },
+    {
+      "id": 141,
+      "name": "OKHLA BIRD SANCTUARY",
+      "code": "OKBS",
+      "interchange": false,
+      "line_no": 8,
+      "sequence": 24
+    },
+    {
+      "id": 140,
+      "name": "BOTANICAL GARDEN",
+      "code": "BCGN",
+      "interchange": true,
+      "line_no": 8,
+      "sequence": 25
+    }
+  ],
+  "LN9": [
+    {
+      "id": 233,
+      "name": "DWARKA",
+      "code": "DW",
+      "interchange": true,
+      "line_no": 9,
+      "sequence": 0
+    },
+    {
+      "id": 241,
+      "name": "NANGLI",
+      "code": "NNGI",
+      "interchange": false,
+      "line_no": 9,
+      "sequence": 1
+    },
+    {
+      "id": 242,
+      "name": "NAJAFGARH",
+      "code": "NFGH",
+      "interchange": false,
+      "line_no": 9,
+      "sequence": 2
+    },
+    {
+      "id": 260,
+      "name": "DHANSA BUS STAND",
+      "code": "DNBT",
+      "interchange": false,
+      "line_no": 9,
+      "sequence": 3
+    }
+  ],
+  "LN10": [
+    {
+      "id": 26,
+      "name": "NEW DELHI (Yellow & Airport Line)",
+      "code": "NDI",
+      "interchange": true,
+      "line_no": 10,
+      "sequence": 0
+    },
+    {
+      "id": 244,
+      "name": "SHIVAJI STADIUM ",
+      "code": "SJSU",
+      "interchange": false,
+      "line_no": 10,
+      "sequence": 1
+    },
+    {
+      "id": 245,
+      "name": "DHAULA KUAN",
+      "code": "DKV",
+      "interchange": true,
+      "line_no": 10,
+      "sequence": 2
+    },
+    {
+      "id": 246,
+      "name": "DELHI AEROCITY",
+      "code": "DACY",
+      "interchange": false,
+      "line_no": 10,
+      "sequence": 3
+    },
+    {
+      "id": 247,
+      "name": "AIRPORT (T-3)",
+      "code": "APOT",
+      "interchange": false,
+      "line_no": 10,
+      "sequence": 4
+    },
+    {
+      "id": 243,
+      "name": "DWARKA SECTOR - 21",
+      "code": "DSTO",
+      "interchange": true,
+      "line_no": 10,
+      "sequence": 5
+    },
+    {
+      "id": 261,
+      "name": "YASHOBHOOMI DWARKA SECTOR  - 25",
+      "code": "IICC",
+      "interchange": false,
+      "line_no": 10,
+      "sequence": 6
+    }
+  ],
+  "LN11": [
+    {
+      "id": 258,
+      "name": "SECTOR 55-56",
+      "code": "S55",
+      "interchange": false,
+      "line_no": 11,
+      "sequence": 0
+    },
+    {
+      "id": 257,
+      "name": "SECTOR-54 CHOWK",
+      "code": "AIT",
+      "interchange": false,
+      "line_no": 11,
+      "sequence": 1
+    },
+    {
+      "id": 256,
+      "name": "SECTOR-53-54",
+      "code": "S53",
+      "interchange": false,
+      "line_no": 11,
+      "sequence": 2
+    },
+    {
+      "id": 255,
+      "name": "SECTOR-42-43",
+      "code": "SUL",
+      "interchange": false,
+      "line_no": 11,
+      "sequence": 3
+    },
+    {
+      "id": 254,
+      "name": "PHASE-1",
+      "code": "PH1",
+      "interchange": false,
+      "line_no": 11,
+      "sequence": 4
+    },
+    {
+      "id": 44,
+      "name": "SIKANDERPUR",
+      "code": "SKRP",
+      "interchange": true,
+      "line_no": 11,
+      "sequence": 5
+    },
+    {
+      "id": 249,
+      "name": "PHASE-2",
+      "code": "DL2",
+      "interchange": false,
+      "line_no": 11,
+      "sequence": 6
+    },
+    {
+      "id": 250,
+      "name": "BELVEDERE TOWERS",
+      "code": "BEL",
+      "interchange": false,
+      "line_no": 11,
+      "sequence": 7
+    },
+    {
+      "id": 251,
+      "name": "CYBER CITY",
+      "code": "GAT",
+      "interchange": false,
+      "line_no": 11,
+      "sequence": 8
+    },
+    {
+      "id": 252,
+      "name": "MOULSARI AVENUE",
+      "code": "MAL",
+      "interchange": false,
+      "line_no": 11,
+      "sequence": 9
+    },
+    {
+      "id": 253,
+      "name": "PHASE-3",
+      "code": "DL3",
+      "interchange": false,
+      "line_no": 11,
+      "sequence": 10
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "delhi-metro-price-map",
+  "version": "1.0.0",
+  "description": "A web app that calculates and displays Delhi Metro fare price increases (price hops) for given stations and metro lines",
+  "main": "backend/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "node --watch backend/server.js",
+    "client": "vite --host 0.0.0.0 --config frontend/vite.config.js",
+    "build": "vite build --config frontend/vite.config.js",
+    "preview": "vite preview --config frontend/vite.config.js"
+  },
+  "keywords": [
+    "delhi-metro",
+    "fare-calculator",
+    "metro-map",
+    "price-visualization"
+  ],
+  "author": "Mir Asrar <mirasrar200@gmail.com>",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "sqlite3": "^6.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "allowScripts": {
+    "sqlite3@6.0.1": true
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "vite": "^5.4.11"
+  }
+}
